@@ -2,7 +2,7 @@
 
 Structured Data Structures & Algorithms practice repository (Scaler curriculum) implemented in **Java** using **Maven**, with unit test support for both **JUnit 5** and **TestNG**.
 
-Each problem lives in a single self-contained file under `src/test/java/` containing both the solution and its `@Test` cases.
+Follows the standard Maven layout (`src/main/java` + `src/test/java`). Each DSA problem lives in a single self-contained file under `src/test/java/` containing both the solution and its `@Test` cases.
 
 ## Project Structure
 
@@ -10,6 +10,7 @@ Each problem lives in a single self-contained file under `src/test/java/` contai
 DSALearningAndPracticeFromScaler/
 ├── pom.xml
 ├── src/
+│   ├── main/java/                 # Standard Maven main source folder
 │   └── test/java/
 │       └── arrays/
 │           └── SampleTwoSumTest.java   # Solution + @Test cases in one file
