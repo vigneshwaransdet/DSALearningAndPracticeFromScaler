@@ -3,7 +3,7 @@ package Module1.Intermediate1.arrays.PrefixSum;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
-public class PrefixSum {
+public class PrefixSum_BruteForceApproach {
     /*
      * Given an integer array of size N & an integer Q
      * 
@@ -21,11 +21,11 @@ public class PrefixSum {
      * Constraints : 1 <= N <= 10^5, 1 <= Q <= 10^5
      *
      * What is TLE? : Time Limit Exceeded.
-     *   - Platforms (Scaler / LeetCode) usually give ~1 second per test case.
-     *   - A computer can run roughly ~10^8 operations (10 crore) in 1 second.
-     *   - Here, in worst case: Q * N = 10^5 * 10^5 = 10^10 ops (1000 crore).
-     *   - That takes ~100 seconds, so the platform stops the code -> TLE!
-     *   - Thumb rule: <= 10^7 ops -> Pass | >= 10^9 ops -> Definitely TLE.
+     * - Platforms (Scaler / LeetCode) usually give ~1 second per test case.
+     * - A computer can run roughly ~10^8 operations (10 crore) in 1 second.
+     * - Here, in worst case: Q * N = 10^5 * 10^5 = 10^10 ops (1000 crore).
+     * - That takes ~100 seconds, so the platform stops the code -> TLE!
+     * - Thumb rule: <= 10^7 ops -> Pass | >= 10^9 ops -> Definitely TLE.
      */
 
     // Brute Force Approach (Tanglish):
@@ -36,11 +36,11 @@ public class PrefixSum {
      * Constraints : 1 <= N <= 10^5, 1 <= Q <= 10^5
      *
      * TLE na enna? : Time Limit Exceeded.
-     *   - Scaler / LeetCode mari platforms usually ~1 second limit tharum.
-     *   - Oru computer 1 sec-la roughly ~10^8 operations (10 crore) thaan run pannum.
-     *   - Inga worst case-la: Q * N = 10^5 * 10^5 = 10^10 ops (1000 crore).
-     *   - Ithu ~100 seconds edukkum, so platform code-ah stop panni TLE kodukum!
-     *   - Thumb rule: <= 10^7 ops -> Pass | >= 10^9 ops -> Definitely TLE.
+     * - Scaler / LeetCode mari platforms usually ~1 second limit tharum.
+     * - Oru computer 1 sec-la roughly ~10^8 operations (10 crore) thaan run pannum.
+     * - Inga worst case-la: Q * N = 10^5 * 10^5 = 10^10 ops (1000 crore).
+     * - Ithu ~100 seconds edukkum, so platform code-ah stop panni TLE kodukum!
+     * - Thumb rule: <= 10^7 ops -> Pass | >= 10^9 ops -> Definitely TLE.
      */
     @Test
     public void bruteForceTest01() {

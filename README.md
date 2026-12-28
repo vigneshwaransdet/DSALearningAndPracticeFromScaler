@@ -8,7 +8,7 @@ Follows the standard Maven layout (`src/main/java` + `src/test/java`). Each DSA 
 
 | Module | Topic | Solved | Status |
 | :--- | :--- | :---: | :--- |
-| Module 1 (Intermediate 1) | [Prefix Sum](src/test/java/Module1/Intermediate1/arrays/PrefixSum/) | 1 | In Progress (Brute Force done) |
+| Module 1 (Intermediate 1) | [Prefix Sum](src/test/java/Module1/Intermediate1/arrays/PrefixSum/) | 2 | Done (Brute Force + Optimized) |
 | Module 1 (Intermediate 1) | Carry Forward | 0 | Upcoming |
 | Module 1 (Intermediate 1) | Subarrays | 0 | Upcoming |
 
@@ -18,19 +18,20 @@ Follows the standard Maven layout (`src/main/java` + `src/test/java`). Each DSA 
 DSALearningAndPracticeFromScaler/
 ├── pom.xml
 ├── src/
-│   ├── main/java/                         # Standard Maven main source folder
+│   ├── main/java/                                         # Standard Maven main source folder
 │   └── test/java/
 │       └── Module1/
 │           └── Intermediate1/
 │               └── arrays/
 │                   └── PrefixSum/
-│                       └── PrefixSum.java # Solution + JUnit 5 @Test cases
+│                       ├── PrefixSum_BruteForceApproach.java
+│                       └── PrefixSum_OptimizedApproach.java
 └── README.md
 ```
 
 ## Running Tests
 
 ```bash
-# Run a specific problem's tests
-mvn test -Dtest=PrefixSum
+# Run both Prefix Sum test classes
+mvn test -Dtest="PrefixSum_BruteForceApproach,PrefixSum_OptimizedApproach"
 ```
