@@ -1,8 +1,16 @@
 # DSA Learning & Practice (Java · Maven)
 
-Structured Data Structures & Algorithms practice repository (Scaler curriculum) implemented in **Java** using **Maven**, with unit test support for both **JUnit 5** and **TestNG**.
+Structured Data Structures & Algorithms practice repository (Scaler curriculum) implemented in **Java** using **Maven** and **JUnit 5**.
 
-Follows the standard Maven layout (`src/main/java` + `src/test/java`). Each DSA problem lives in a single self-contained file under `src/test/java/` containing both the solution and its `@Test` cases.
+Follows the standard Maven layout (`src/main/java` + `src/test/java`). Each DSA problem lives in a single self-contained file under `src/test/java/` containing both the solution and its JUnit 5 `@Test` cases, with separate **English** and **Tanglish** explanation comments.
+
+## Progress
+
+| Module | Topic | Solved | Status |
+| :--- | :--- | :---: | :--- |
+| Module 1 (Intermediate 1) | [Prefix Sum](src/test/java/Module1/Intermediate1/arrays/PrefixSum/) | 1 | In Progress (Brute Force done) |
+| Module 1 (Intermediate 1) | Carry Forward | 0 | Upcoming |
+| Module 1 (Intermediate 1) | Subarrays | 0 | Upcoming |
 
 ## Project Structure
 
@@ -10,29 +18,19 @@ Follows the standard Maven layout (`src/main/java` + `src/test/java`). Each DSA 
 DSALearningAndPracticeFromScaler/
 ├── pom.xml
 ├── src/
-│   ├── main/java/                 # Standard Maven main source folder
+│   ├── main/java/                         # Standard Maven main source folder
 │   └── test/java/
-│       └── arrays/
-│           └── SampleTwoSumTest.java   # Solution + @Test cases in one file
+│       └── Module1/
+│           └── Intermediate1/
+│               └── arrays/
+│                   └── PrefixSum/
+│                       └── PrefixSum.java # Solution + JUnit 5 @Test cases
 └── README.md
 ```
-
-### Planned Topic Packages
-- `arrays` — Intro & Arrays
-- `hashing` — Hashing
-- `twopointers` — Two Pointers & Sliding Window
-- `recursion` — Recursion & Backtracking
-- `sorting` — Sorting & Binary Search
-- `linkedlist` — Linked List
-- `stackqueue` — Stack & Queue
-- `trees` — Trees & Heaps
-- `graphs` — Graphs
-- `dp` — Dynamic Programming
 
 ## Running Tests
 
 ```bash
-mvn test
+# Run a specific problem's tests
+mvn test -Dtest=PrefixSum
 ```
-
-> Currently contains `[SAMPLE] Two Sum` (`SampleTwoSumTest.java`) to verify the Maven + JUnit 5/TestNG + GitHub + Notion workflow. It can be removed once real practice starts.
