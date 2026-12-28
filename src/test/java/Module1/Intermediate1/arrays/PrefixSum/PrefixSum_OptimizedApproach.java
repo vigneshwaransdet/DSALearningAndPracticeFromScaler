@@ -114,4 +114,26 @@ public class PrefixSum_OptimizedApproach {
         }
         return result;
     }
+
+    // Example: Space Optimization O(N) -> O(1) (from Lecture Notes - Page 7)
+    // English: Modify the input array in-place instead of creating a new PrefixSumArray.
+    //          (Always ask the interviewer before modifying the input array!)
+    // Tanglish: Puthu PrefixSumArray create pannama input array A mela-ye overwrite panrom -> SC: O(1).
+    //           (Interview-la input array modify panrathuku munnaadi permission kelunga!)
+    @Test
+    public void inPlacePrefixSumSpaceO1ExampleTest() {
+        int[] arr = { 2, 5, -1, 7, 1 };
+        buildPrefixSumInPlace(arr); // modifies arr in-place -> { 2, 7, 6, 13, 14 }
+        Assertions.assertArrayEquals(new int[] { 2, 7, 6, 13, 14 }, arr);
+
+        int[][] query = { { 1, 3 } };
+        int[] actualResult = queryRangeSumZeroBased(query, arr);
+        Assertions.assertArrayEquals(new int[] { 11 }, actualResult);
+    }
+
+    public void buildPrefixSumInPlace(int[] arr) {
+        for (int i = 1; i < arr.length; i++) {
+            arr[i] = arr[i - 1] + arr[i];
+        }
+    }
 }
