@@ -31,6 +31,8 @@ Follow this exact 1-to-1 structure in Notion:
   - Keep a separate `Lecture Notes` folder inside each topic folder.
   - Read every PDF page via `page_image` (not just raw text) so handwritten diagrams, tables, formulas, and code are accurate.
   - Rewrite cleanly into mobile-friendly Notion notes (with `<table-of-contents />`) — never blind copy-paste.
+- **LeetCode:**
+  - Keep a separate `LeetCode` folder inside each topic folder for verified LeetCode submissions (stats, problem, constraints, mistakes, English + Tanglish notes, and verbatim Java code toggle).
 
 ## 5. Mandatory Double-Check Before Finishing
 - **GitHub / Maven:** Run `mvn test -Dtest=<ClassName>` to verify compilation and tests pass before committing/pushing.
