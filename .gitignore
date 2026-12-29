@@ -19,6 +19,9 @@ release.properties
 .classpath
 .project
 
+# Local lecture notes (kept in Notion / local only, not pushed to public repo)
+**/LectureNotes/
+
 # OS
 .DS_Store
 Thumbs.db
