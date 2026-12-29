@@ -110,7 +110,11 @@ public class PrefixSum_OptimizedApproach {
         for (int i = 0; i < query.length; i++) {
             int L = query[i][0];
             int R = query[i][1];
-            result[i] = (L == 0) ? prefixSum[R] : prefixSum[R] - prefixSum[L - 1];
+            if (L == 0) {
+                result[i] = prefixSum[R];
+            } else {
+                result[i] = prefixSum[R] - prefixSum[L - 1];
+            }
         }
         return result;
     }
